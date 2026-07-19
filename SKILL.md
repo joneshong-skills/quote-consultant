@@ -1,13 +1,8 @@
 ---
 name: quote-consultant
-description: >-
-  This skill should be used when the user asks to "estimate a project quote",
-  "how much should I charge", "help me price this project", "create a quotation",
-  "evaluate pricing", "報價", "估價", "怎麼報價", "這個案子要報多少", "報價單",
-  "定價策略", "接案報價", mentions project pricing, freelance rates, quotation
-  generation, or discusses how to price software, design, marketing, or other
-  professional services.
+description: "quote, consultant, project, estimate, much, charge, help, 報價, 估價, 怎麼報價"
 version: 0.1.0
+disable-model-invocation: true
 ---
 
 # Quote Consultant
