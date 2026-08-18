@@ -2,7 +2,6 @@
 name: quote-consultant
 description: "quote, consultant, project, estimate, much, charge, help, 報價, 估價, 怎麼報價"
 version: 0.1.0
-disable-model-invocation: true
 ---
 
 # Quote Consultant
